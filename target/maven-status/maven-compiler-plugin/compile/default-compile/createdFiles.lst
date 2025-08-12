@@ -1,6 +1,0 @@
-net\sowm\sms\entity\Student.class
-net\sowm\sms\repository\StudentRepository.class
-net\sowm\sms\StudentManagementSystemApplication.class
-net\sowm\sms\service\impl\StudentServiceImpl.class
-net\sowm\sms\service\StudentService.class
-net\sowm\sms\controller\StudentController.class
